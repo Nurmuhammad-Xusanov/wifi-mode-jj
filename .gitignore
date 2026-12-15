@@ -1,0 +1,14 @@
+# runtime captures / temp
+*.pcap
+*.pcapng
+*.cap
+*.log
+*.22000
+wifi-mode-last-scan
+wifi-mode-bl.txt
+.DS_Store
+
+# v2 runtime output (kept in the repo folder, not in git)
+captures/
+wordlists/
+lib/beacon_inject
