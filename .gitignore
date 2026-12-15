@@ -12,3 +12,7 @@ wifi-mode-bl.txt
 captures/
 wordlists/
 lib/beacon_inject
+
+# python cache
+__pycache__/
+*.pyc
